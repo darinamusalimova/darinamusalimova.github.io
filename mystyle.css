@@ -1,0 +1,13 @@
+body {
+ background: #FFEEEE;
+  color: black;
+
+}
+
+h1 {
+ background-repeat: no-repeat;
+ background-image: url(./images/cat.png);
+ padding-top: 30px;
+ padding-bottom: 30px;
+ padding-left: 120px;
+}
